@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "providers": {
+    "fake_provider": {
+      "provider": "vibe-profile-demo",
+      "totalSessions": 128,
+      "totalMessages": 4520,
+      "firstSessionDate": "2026-01-01",
+      "dailyActivity": [
+        { "date": "2026-04-01", "messageCount": 42, "sessionCount": 2 },
+        { "date": "2026-04-02", "messageCount": 85, "sessionCount": 3 },
+        { "date": "2026-04-03", "messageCount": 14, "sessionCount": 1 },
+        { "date": "2026-04-04", "messageCount": 0, "sessionCount": 0 },
+        { "date": "2026-04-05", "messageCount": 120, "sessionCount": 4 },
+        { "date": "2026-04-06", "messageCount": 65, "sessionCount": 2 },
+        { "date": "2026-04-07", "messageCount": 204, "sessionCount": 5 }
+      ],
+      "modelUsage": {
+        "claude-3-opus-20240229": {
+          "inputTokens": 2840500,
+          "outputTokens": 450200,
+          "cacheCreationInputTokens": 1050000,
+          "cacheReadInputTokens": 5000000
+        },
+        "gpt-4-turbo": {
+          "inputTokens": 1200000,
+          "outputTokens": 200000
+        },
+        "gemini-1.5-pro": {
+          "inputTokens": 3000000,
+          "outputTokens": 600000
+        }
+      }
+    }
+  }
+}

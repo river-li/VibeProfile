@@ -1,0 +1,43 @@
+<svg width="450" height="275" viewBox="0 0 450 275" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=JetBrains+Mono&amp;display=swap');
+  </style>
+  <rect x="0.5" y="0.5" width="449" height="274" rx="8.5" fill="#0a0e17" stroke="rgba(255,255,255,0.1)"/>
+  
+  <g transform="translate(25, 25)">
+    <text x="0" y="0" font-family="'Inter', -apple-system, sans-serif" font-size="18" font-weight="700" fill="#f0f4fc">⚡ Open Source Developer Vibe Profile</text>
+  </g>
+
+  <g transform="translate(25, 60)">
+    <text x="0" y="0" font-family="'Inter', sans-serif" font-size="12" fill="#94a3b8">Total Tokens: <tspan font-weight="700" fill="#ffffff">13.3M</tspan></text>
+    <text x="140" y="0" font-family="'Inter', sans-serif" font-size="12" fill="#94a3b8">API Cost: <tspan font-weight="700" fill="#ffffff">$111.62</tspan></text>
+  </g>
+
+  <g transform="translate(25, 85)">
+    <text x="0" y="0" font-family="'Inter', sans-serif" font-size="12" fill="#94a3b8">Total Sessions: <tspan font-weight="700" fill="#ffffff">128</tspan></text>
+    <text x="140" y="0" font-family="'Inter', sans-serif" font-size="12" fill="#94a3b8">Total Messages: <tspan font-weight="700" fill="#ffffff">4.5k</tspan></text>
+  </g>
+<g transform="translate(25, 110)"><rect x="0" y="0" width="400" height="8" rx="4" fill="rgba(255,255,255,0.1)" /></g><g transform="translate(25, 135)"></g>
+    <g transform="translate(25, 175)">
+      <text x="0" y="0" font-family="'Inter', -apple-system, sans-serif" font-size="14" font-weight="600" fill="#f0f4fc">Top Models</text>
+    </g>
+  
+      <g transform="translate(25, 195)">
+        <circle cx="4" cy="-3" r="3" fill="undefined" />
+        <text x="13" y="0" font-family="'JetBrains Mono', monospace" font-size="11" fill="#f0f4fc">claude-3-opus-20240229</text>
+        <text x="300" y="0" font-family="'Inter', sans-serif" font-size="11" fill="#94a3b8">8.3M tkns</text>
+      </g>
+    
+      <g transform="translate(25, 215)">
+        <circle cx="4" cy="-3" r="3" fill="undefined" />
+        <text x="13" y="0" font-family="'JetBrains Mono', monospace" font-size="11" fill="#f0f4fc">gemini-1.5-pro</text>
+        <text x="300" y="0" font-family="'Inter', sans-serif" font-size="11" fill="#94a3b8">3.6M tkns</text>
+      </g>
+    
+      <g transform="translate(25, 235)">
+        <circle cx="4" cy="-3" r="3" fill="undefined" />
+        <text x="13" y="0" font-family="'JetBrains Mono', monospace" font-size="11" fill="#f0f4fc">gpt-4-turbo</text>
+        <text x="300" y="0" font-family="'Inter', sans-serif" font-size="11" fill="#94a3b8">1.4M tkns</text>
+      </g>
+    
+</svg>

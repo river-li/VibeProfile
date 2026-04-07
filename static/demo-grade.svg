@@ -1,0 +1,41 @@
+<svg width="450" height="205" viewBox="0 0 450 205" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=JetBrains+Mono&amp;display=swap');
+  </style>
+  <rect x="0.5" y="0.5" width="449" height="204" rx="8.5" fill="#0a0e17" stroke="rgba(255,255,255,0.1)"/>
+  
+    <g transform="translate(25, 25)">
+      <text x="0" y="0" font-family="'Inter', -apple-system, sans-serif" font-size="18" font-weight="700" fill="#f0f4fc">⚡ Open Source Developer's Vibe Stats</text>
+    </g>
+  
+      <g transform="translate(25, 60)">
+        <text x="0" y="0" font-family="'Inter', sans-serif" font-size="13" font-weight="600" fill="#94a3b8">Total Tokens:</text>
+        <text x="160" y="0" font-family="'Inter', sans-serif" font-size="13" font-weight="700" fill="#ffffff">13.3M</text>
+      </g>
+    
+      <g transform="translate(25, 85)">
+        <text x="0" y="0" font-family="'Inter', sans-serif" font-size="13" font-weight="600" fill="#94a3b8">Total Sessions:</text>
+        <text x="160" y="0" font-family="'Inter', sans-serif" font-size="13" font-weight="700" fill="#ffffff">128</text>
+      </g>
+    
+      <g transform="translate(25, 110)">
+        <text x="0" y="0" font-family="'Inter', sans-serif" font-size="13" font-weight="600" fill="#94a3b8">Total Messages:</text>
+        <text x="160" y="0" font-family="'Inter', sans-serif" font-size="13" font-weight="700" fill="#ffffff">4.5k</text>
+      </g>
+    
+      <g transform="translate(25, 135)">
+        <text x="0" y="0" font-family="'Inter', sans-serif" font-size="13" font-weight="600" fill="#94a3b8">Estimated Cost:</text>
+        <text x="160" y="0" font-family="'Inter', sans-serif" font-size="13" font-weight="700" fill="#ffffff">$111.62</text>
+      </g>
+    
+      <g transform="translate(25, 160)">
+        <text x="0" y="0" font-family="'Inter', sans-serif" font-size="13" font-weight="600" fill="#94a3b8">Top Provider:</text>
+        <text x="160" y="0" font-family="'Inter', sans-serif" font-size="13" font-weight="700" fill="#ffffff">FAKE_PROVIDER</text>
+      </g>
+    
+    <!-- Grade Circle -->
+    <circle cx="350" cy="100" r="45" fill="none" stroke="#10b981" stroke-width="6" opacity="0.2"/>
+    <circle cx="350" cy="100" r="45" fill="none" stroke="#10b981" stroke-width="6" stroke-dasharray="282.6" stroke-dashoffset="60" stroke-linecap="round"/>
+    <text x="350" y="110" font-family="'Inter', sans-serif" font-size="32" font-weight="800" fill="#f0f4fc" text-anchor="middle">A+</text>
+  
+</svg>

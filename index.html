@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vibe Profile — AI Coding Usage Stats</title>
+  <meta name="description" content="Generate a beautiful GitHub-style profile card showing your AI coding assistant usage across Claude, Codex, and Gemini.">
+  <link rel="stylesheet" href="index.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+</head>
+<body>
+  <div class="app-container">
+
+    <!-- ======================== DROP ZONE ======================== -->
+    <div id="drop-zone" class="drop-zone">
+      <div class="drop-zone__icon">⚡</div>
+      <h1 class="drop-zone__title">Vibe Profile</h1>
+      <p class="drop-zone__subtitle">Drop your <code>profile-data.json</code> files (from multiple machines) to merge and generate your stats card</p>
+      <p class="drop-zone__hint">bash collect.sh &amp;&amp; open index.html</p>
+      <button id="browse-btn" class="drop-zone__btn">
+        📂 Browse Files
+      </button>
+      <input type="file" id="file-input" accept=".json" multiple>
+    </div>
+
+    <!-- ======================== PROFILE ======================== -->
+    <div id="profile" class="profile">
+
+      <!-- Hero Card -->
+      <section class="hero-card" id="hero-card">
+        <div class="hero-card__top">
+          <div class="hero-card__avatar" id="hero-avatar">V</div>
+          <div class="hero-card__info">
+            <div class="hero-card__username" id="hero-username">vibe-coder</div>
+            <div class="hero-card__tagline" id="hero-tagline">Vibe coding since …</div>
+            <div class="hero-card__badges" id="hero-badges"></div>
+          </div>
+        </div>
+        <div class="hero-stats" id="hero-stats">
+          <!-- Filled by JS -->
+        </div>
+      </section>
+
+      <!-- Activity Heatmap -->
+      <section class="heatmap-card" id="heatmap-section">
+        <div class="heatmap-card__header">
+          <div class="heatmap-card__title">
+            🔥 Activity Heatmap
+          </div>
+          <div class="heatmap-card__legend" id="heatmap-legend">
+            <span>Less</span>
+            <div class="heatmap-card__legend-cell" style="background: rgba(16, 185, 129, 0.1)"></div>
+            <div class="heatmap-card__legend-cell" style="background: rgba(16, 185, 129, 0.3)"></div>
+            <div class="heatmap-card__legend-cell" style="background: rgba(16, 185, 129, 0.55)"></div>
+            <div class="heatmap-card__legend-cell" style="background: rgba(16, 185, 129, 0.8)"></div>
+            <div class="heatmap-card__legend-cell" style="background: #10b981"></div>
+            <span>More</span>
+          </div>
+        </div>
+        <div class="heatmap-container">
+          <canvas id="heatmap-canvas"></canvas>
+        </div>
+      </section>
+
+      <!-- Stats Grid -->
+      <div class="stats-grid" id="stats-grid">
+
+        <!-- Token Usage Card -->
+        <div class="stat-card" id="token-card">
+          <div class="stat-card__header">
+            <div class="stat-card__icon stat-card__icon--neutral">📊</div>
+            <span class="stat-card__title">Token Usage by Provider</span>
+          </div>
+          <div class="stat-card__body" id="token-bars">
+            <!-- Filled by JS -->
+          </div>
+        </div>
+
+        <!-- Tool Distribution Card -->
+        <div class="stat-card" id="distribution-card">
+          <div class="stat-card__header">
+            <div class="stat-card__icon stat-card__icon--neutral">🧩</div>
+            <span class="stat-card__title">Tool Distribution</span>
+          </div>
+          <div class="stat-card__body">
+            <div class="donut-container">
+              <canvas id="donut-chart" class="donut-chart" width="140" height="140"></canvas>
+              <div class="donut-legend" id="donut-legend">
+                <!-- Filled by JS -->
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cost Estimate Card -->
+        <div class="stat-card" id="cost-card">
+          <div class="stat-card__header">
+            <div class="stat-card__icon stat-card__icon--neutral">💰</div>
+            <span class="stat-card__title">Estimated API Cost</span>
+          </div>
+          <div class="stat-card__body" id="cost-body">
+            <!-- Filled by JS -->
+          </div>
+        </div>
+
+        <!-- Model Breakdown Card -->
+        <div class="stat-card" id="model-card">
+          <div class="stat-card__header">
+            <div class="stat-card__icon stat-card__icon--neutral">🤖</div>
+            <span class="stat-card__title">Models Used</span>
+          </div>
+          <div class="stat-card__body" id="model-body">
+            <!-- Filled by JS -->
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Hour Distribution -->
+      <section class="heatmap-card" id="hour-section">
+        <div class="heatmap-card__header">
+          <div class="heatmap-card__title">
+            🕐 Coding Hour Distribution
+          </div>
+        </div>
+        <div class="hour-chart-container">
+          <canvas id="hour-chart"></canvas>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="profile-footer">
+        <p>Generated by <strong>Vibe Profile</strong> · Data stays on your machine · <a href="https://github.com" target="_blank" rel="noopener">GitHub</a></p>
+      </footer>
+
+    </div>
+  </div>
+
+  <script src="model_price.js"></script>
+  <script src="js/analyzer.js"></script>
+  <script src="js/chart.js"></script>
+  <script src="js/card.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
